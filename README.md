@@ -28,6 +28,11 @@ The list of all MeetUps held by date:
 
 | #    | Date       | Title & Link                                                                                                                                 |
 |------|------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| #115 | 10/12/2026 | [The mob is dead, long live the mob!](meetups/meetup115-mob)                                                                                 |
+| #114 | 12/11/2026 | [Structured Networking & Community Vision](meetups/meetup114-structured-networking)                                                          |
+| #113 | 08/10/2026 | [Sandboxing AI Coding Agents](meetups/meetup113-sandbox-ai)                                                                                  |
+| #112 | 10/09/2026 | [The Local LLM Dilemma](meetups/meetup112-local-llm-dilemma)                                                                                 |
+| #111 | 23/07/2026 | [🌇 Summer social get-together (Sea View + Grill)](meetups/meetup111-summer-social)                                                          |
 | #110 | 09/07/2026 | [Guiding Engineering Teams with AI](meetups/meetup110-guiding-with_ai)                                                                       |
 | #109 | 04/06/2026 | [Building Resilient Global Data & Presence Platforms](meetups/meetup109-presence-platforms)                                                  |
 | #108 | 14/05/2026 | [Investments for Geeks](meetups/meetup108-investing)                                                                                         |
@@ -151,6 +156,9 @@ The list of all Hack Sessions held by date:
 
 | Date | Title & Link |
 |------|--------------|
+| 20/12/2026 | [STEM Robotics Playground by TALOS EduRobots & xSTEAM Education 🤖](https://www.meetup.com/devstaff/events/317563426/) |
+| 22/11/2026 | [AI Creator Workshop for Kids](https://www.meetup.com/devstaff/events/317437689/) |
+| 19/11/2026 | [Beyond the IDE: Exploring Agentic Development Environments](https://www.meetup.com/devstaff/events/317341350/) |
 | 09/04/2026 | [Coding Agents](https://www.meetup.com/devstaff/events/314161955/) |
 | 21/01/2026 | [Home Automation](https://www.meetup.com/devstaff/events/312845594/) |
 | 30/09/2025 | [AI for Devs: Crafting Creativity with Gemini 2.5, Imagen & Co](https://www.meetup.com/devstaff/events/310743941/) |
